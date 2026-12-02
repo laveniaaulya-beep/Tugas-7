@@ -200,34 +200,10 @@
         "    print(f\"Ditemukan di indeks {idx} (nilai {data[idx]})\")"
       ],
       "metadata": {
-        "colab": {
-          "base_uri": "https://localhost:8080/"
-        },
-        "id": "mt7JEym_vDvV",
-        "outputId": "477027e7-f916-4ef3-f8ce-15975b72cf59"
+        "id": "mt7JEym_vDvV"
       },
       "execution_count": null,
-      "outputs": [
-        {
-          "name": "stdout",
-          "output_type": "stream",
-          "text": [
-            "Jumlah data: 34\n",
-            "data[0]: 222\n",
-            "data[1]: 11\n",
-            "data[2]: 78\n",
-            "data[3]: 67\n",
-            "data[4]: 99\n",
-            "data[5]: 00\n",
-            "data[6]: 89\n",
-            "data[7]: 90\n",
-            "data[8]: 90\n",
-            "data[9]: 99\n",
-            "data[10]: 00\n",
-            "data[11]: 88\n"
-          ]
-        }
-      ]
+      "outputs": []
     }
   ]
 }
